@@ -1,0 +1,66 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --link-px: 0.25rem;  /* Horizontal padding on links in both menus */
+}
+
+
+
+.breadcrumb-nav ol {
+  list-style: none;
+}
+
+.breadcrumb-nav li {
+  display: inline;
+}
+
+.breadcrumb-nav li + li::before {
+  padding: 4px;
+  content: "/\00a0";
+}
+
+.breadcrumb-nav a {
+  display: inline-block;
+  padding: var(--link-px);
+  text-decoration: none;
+}
+
+.breadcrumb-nav a:hover {
+  text-decoration: underline;
+}
+
+
+
+.wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+
+
+.article-section-nav {
+  position: sticky;
+  top: 0rem;
+}
+
+.article-section-nav li {
+  display: block;
+}
+
+.article-section-nav a {
+  padding: var(--link-px);
+  text-decoration: none;
+  display: block;
+}
+
+.article-section-nav a:hover {
+  text-decoration: underline;
+}

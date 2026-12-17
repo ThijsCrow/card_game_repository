@@ -1,0 +1,64 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.breadcrumb-nav ol {
+  list-style: none;
+}
+
+/* Display list items side by side */
+.breadcrumb-nav li {
+  display: inline;
+}
+
+/* Add a slash symbol (/) before each subsequent list item */
+.breadcrumb-nav li + li::before {
+  padding: 4px;
+  content: "/\00a0";
+}
+
+/* Add a color to all links inside the breadcrumb */
+.breadcrumb-nav a {
+  text-decoration: none;
+}
+
+/* Add a color on mouse-over */
+.breadcrumb-nav a:hover {
+  text-decoration: underline;
+}
+
+
+
+.wrapper {
+  display: flex;
+  align-items: flex-start; /* Required so sticky child can stick inside flex container */
+  gap: 2rem;
+}
+
+
+
+.article-section-nav {
+  position: sticky;
+  top: 0rem;
+}
+
+.article-section-nav li {
+  display: inline;
+}
+
+.article-section-nav a {
+  padding: 4px;
+  text-decoration: none;
+  display: block;
+}
+
+.article-section-nav a:hover {
+  text-decoration: underline;
+}
